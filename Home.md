@@ -2,5 +2,5 @@
 
 * [MVP List](MVP-List)
 * [Technologies](Technologies)
-* [Project Wireframes]()
-* [Timeline]()
+* [Wireframes](Wireframes)
+* [Timeline](Timeline)
