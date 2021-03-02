@@ -1,1 +1,1 @@
-This project is made using JS, HTML, and CSS with [parcel](https://parceljs.org/) as a bundler.
+This project is made using JS, HTML, and CSS with [Webpack](https://webpack.js.org/) as a bundler.
