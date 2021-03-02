@@ -1,1 +1,1 @@
-# Astro
+This project is made using JS, HTML, and CSS with [parcel](https://parceljs.org/) as my bundler.
